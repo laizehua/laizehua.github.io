@@ -16,4 +16,16 @@ All my papers (published and unpublished) and codes will be in this site.
 
 My email address is lzh at amss dot ac dot cn
 
-Last updated in 2026/05/13.
+
+
+# Announcement
+
+In the Spring 2027 semester. I am going to hold a in-person seminar on (arithmetic) tensor geometry. 
+
+My lecture notes on [Tensor Geometry](/files/tensorgeometry.pdf). Welcome to contact me and make suggestions.
+
+
+
+
+
+Last updated in 2026/12/30.
